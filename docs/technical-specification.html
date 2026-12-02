@@ -1,0 +1,296 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Technical Product Specification | FAVR AI</title><meta name="description" content="Eight functional modules, instructor and learner workflows, conceptual data architecture, MVP scope, acceptance criteria and open technical questions.">
+<link rel="stylesheet" href="../assets/site.css"></head><body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header"><div class="bar"><a class="wordmark" href="../index.html" aria-label="FAVR AI home"><b>FAVR<i>&nbsp;AI</i></b><span>Human capacity by design.</span></a>
+<nav aria-label="Portal"><a href="../index.html#vision"><span class="num">01</span>Vision</a><a href="../index.html#framework"><span class="num">02</span>Framework</a><a href="../index.html#instruction"><span class="num">03</span>Instruction</a><a href="../index.html#product"><span class="num">04</span>Technology</a><a href="../index.html#research"><span class="num">05</span>Research</a><a href="../index.html#demos"><span class="num">06</span>Demos</a><a href="../index.html#meeting"><span class="num">07</span>Discussion</a><a href="../index.html#literature"><span class="num">08</span>Literature</a><a href="index.html" aria-current="page">Documents</a></nav></div></header>
+<div class="doc-shell">
+<aside class="doc-toc no-print" aria-label="On this page"><p class="kicker">On this page</p><ol><li><a href="#product-definition">1. Product Definition</a></li><li><a href="#problem-statement">2. Problem Statement</a></li><li><a href="#product-objectives">3. Product Objectives</a></li><li><a href="#product-scope">4. Product Scope</a></li><li><a href="#user-roles">5. User Roles</a></li><li><a href="#core-functional-architecture">6. Core Functional Architecture</a></li><li><a href="#instructor-workflow">7. Instructor Workflow</a></li><li><a href="#learner-workflow">8. Learner Workflow</a></li><li><a href="#conceptual-data-architecture">9. Conceptual Data Architecture</a></li><li><a href="#traceability-requirements">10. Traceability Requirements</a></li><li><a href="#instructional-material-generation">11. Instructional Material Generation</a></li><li><a href="#minimum-viable-product">12. Minimum Viable Product</a></li><li><a href="#features-outside-initial-mvp-scope">13. Features Outside Initial MVP Scope</a></li><li><a href="#mvp-acceptance-criteria">14. MVP Acceptance Criteria</a></li><li><a href="#nonfunctional-requirements">15. Nonfunctional Requirements</a></li><li><a href="#technical-risk-and-failure-management">16. Technical Risk and Failure Management</a></li><li><a href="#proposed-technical-development-phases">17. Proposed Technical Development Phases</a></li><li><a href="#founder-and-technical-responsibilities">18. Founder and Technical Responsibilities</a></li><li><a href="#open-technical-questions">19. Open Technical Questions</a></li><li><a href="#product-integrity-statement">20. Product Integrity Statement</a></li><li><a href="#current-basis-and-development-needed">Current basis and development needed</a></li></ol>
+<div class="doc-switch"><p class="kicker">Founder documents</p><a href="executive-summary.html">01 · Executive Summary</a><a href="foundational-framework.html">02 · Foundational Framework Documentation</a><a href="technical-specification.html" aria-current=page>03 · Technical Product Specification</a><a href="research-protocol.html">04 · Research & Validation Protocol</a><a href="research-initiative.html">05 · Research Initiative Overview</a><a href="models.html">Model gallery</a></div></aside>
+<article class="doc-body" id="content">
+<div class="eyebrow">Document 03 of 05 <span class="tag proposed">Proposed for technical feasibility review</span></div>
+<h1 class="doc-title">Technical Product Specification</h1>
+<p class="doc-sub">Objective-Aligned AI Integration & Cognitive Agency Infrastructure</p>
+<div class="doc-meta"><span>Version 0.1 · Pre-MVP Functional Specification · December 2026</span><span>≈ 16 min read</span>
+<a href="files/FAVR-founder-documentation.pdf" download>Download source PDF</a><button class="btn ghost no-print" style="padding:5px 10px;font-size:13px" onclick="window.print()">Print</button></div>
+<div class="prose">
+<h2 id="product-definition"><span class="secnum">1</span>Product Definition</h2>
+<p>FAVR is a proposed AI-enabled instructional infrastructure that translates defined learning and performance objectives into configurable conditions for human and artificial intelligence participation.</p>
+<p>The system is designed to support the acquisition, application, verification, retention, and transfer of human knowledge and skills within AI-enabled environments.</p>
+<p>Unlike conventional generative AI interfaces, FAVR would determine the appropriate conditions of AI assistance relative to the intended human capability rather than treating task completion as the primary outcome.</p>
+<p>The product operationalizes the Foundation, Augmentation, Verification, and Responsibility framework through instructional design, controlled AI interactions, evidence collection, and independent assessment.</p>
+<h2 id="problem-statement"><span class="secnum">2</span>Problem Statement</h2>
+<p>Existing AI-enabled instructional tools frequently prioritize:</p>
+<ul><li>Content generation.</li><li>Personalized assistance.</li><li>Task completion.</li><li>Instructional efficiency.</li><li>Immediate performance.</li></ul>
+<p>These capabilities do not inherently establish whether the individual has acquired, retained, or can independently apply the knowledge and skills associated with the task.</p>
+<p>FAVR addresses the gap between AI-assisted performance and demonstrable human capability. The proposed system must make the relationship between instructional objectives, AI contributions, human cognitive participation, and evidence of learning observable.</p>
+<h2 id="product-objectives"><span class="secnum">3</span>Product Objectives</h2>
+<p>The product must enable instructors and instructional designers to:</p>
+<ol><li>Define the human capability an instructional experience is intended to develop.</li><li>Identify prerequisite knowledge and skills.</li><li>Establish appropriate conditions for AI assistance.</li><li>Generate or configure objective-aligned instructional experiences.</li><li>Embed cognitive safeguards within those experiences.</li><li>Provide individualized and accessible learning pathways.</li><li>Collect meaningful evidence of human cognitive participation.</li><li>Assess independent understanding, retention, and transfer.</li><li>Maintain traceability between instructional intent and implementation.</li></ol>
+<p>The product must enable learners to:</p>
+<ol><li>Understand the objective and criteria for success.</li><li>Acquire necessary knowledge and skills.</li><li>Engage with AI within appropriate instructional conditions.</li><li>Make intentional decisions about AI utilization.</li><li>Verify AI-generated information and contributions.</li><li>Maintain accountable authorship.</li><li>Demonstrate independent capability.</li><li>Develop increasingly autonomous cognitive regulation.</li></ol>
+<h2 id="product-scope"><span class="secnum">4</span>Product Scope</h2>
+<p>FAVR should be developed as an objective-driven instructional system rather than a general- purpose AI assistant.</p>
+<p>The initial application environment will be secondary education, where existing instructional materials and classroom experience can inform product development.</p>
+<p>The underlying architecture should remain adaptable to:</p>
+<ul><li>Higher education.</li><li>Professional training.</li><li>Workforce development.</li><li>Organizational learning.</li><li>Professional certification.</li><li>Continuing education. The instructional objective, rather than the industry or educational setting, should serve as the primary organizing unit.</li></ul>
+<h2 id="user-roles"><span class="secnum">5</span>User Roles</h2>
+<h3 id="instructor-instructional-designer">Instructor / Instructional Designer</h3>
+<p>Responsible for defining instructional objectives, configuring learning conditions, reviewing generated materials, approving safeguards, and evaluating evidence.</p>
+<p>Required capabilities:</p>
+<ul><li>Create and configure instructional experiences.</li><li>Upload or establish instructional source materials.</li><li>Define required human capabilities.</li><li>Establish AI assistance boundaries.</li><li>Configure assessments.</li><li>Approve differentiated learning pathways.</li><li>Review learner evidence.</li><li>Modify instructional conditions.</li></ul>
+<h3 id="learner">Learner</h3>
+<p>Responsible for engaging with instructional materials, developing knowledge and skills, making intentional AI-use decisions, and demonstrating learning.</p>
+<p>Required capabilities:</p>
+<ul><li>Access assigned instructional experiences.</li><li>Complete foundational learning activities.</li><li>Engage with permitted AI assistance.</li><li>Record meaningful decisions and contributions.</li><li>Complete verification activities.</li><li>Demonstrate independent understanding.</li><li>Access approved accommodations.</li></ul>
+<h3 id="organization-administrator">Organization Administrator</h3>
+<p>Responsible for institutional configuration, user permissions, data governance, approved AI providers, and organizational policies.</p>
+<p>This role may be introduced after the initial MVP.</p>
+<h3 id="researcher-evaluator">Researcher / Evaluator</h3>
+<p>Responsible for evaluating implementation fidelity and framework effectiveness through appropriately authorized and de-identified evidence.</p>
+<p>This role may be introduced during formal research and validation.</p>
+<h2 id="core-functional-architecture"><span class="secnum">6</span>Core Functional Architecture</h2>
+<p>The proposed product consists of eight interconnected functional modules.</p>
+<h3 id="module-1-objective-and-capability-engine">Module 1 — Objective and Capability Engine</h3>
+<p><strong>Purpose:</strong> Translate instructional intent into structured system requirements.</p>
+<p>Required inputs:</p>
+<ul><li>Instructional objective.</li><li>Task description.</li><li>Criteria for success.</li><li>Required knowledge and skills.</li><li>Learner readiness.</li><li>Instructional source materials.</li><li>Accessibility requirements.</li><li>Assessment conditions.</li></ul>
+<p>Required outputs:</p>
+<ul><li>Structured objective profile.</li><li>Prerequisite knowledge requirements.</li><li>Objective-essential cognitive processes.</li><li>Proposed AI assistance boundaries.</li><li>Evidence requirements.</li><li>Recommended instructional conditions.</li></ul>
+<p>AI-generated recommendations must remain subject to instructor review and approval.</p>
+<p>The system must not independently redefine the instructional objective without authorization.</p>
+<h3 id="module-2-instructional-design-engine">Module 2 — Instructional Design Engine</h3>
+<p><strong>Purpose:</strong> Generate or configure instructional experiences aligned with the approved objective profile.</p>
+<p>The engine should support:</p>
+<ul><li>Foundational knowledge acquisition.</li><li>Explicit instruction.</li><li>Guided practice.</li><li>Independent practice.</li><li>Formative assessment.</li><li>Retrieval practice.</li><li>AI-supported application.</li><li>Verification activities.</li><li>Independent transfer.</li></ul>
+<p>The system should support two primary instructional development pathways.</p>
+<h3 id="existing-curriculum-pathway">Existing Curriculum Pathway</h3>
+<p>The instructor provides established curriculum, lesson plans, assessments, standards, or instructional materials.</p>
+<p>The system internalizes the provided materials, identifies instructional requirements, and proposes FAVR-aligned safeguards and learning experiences.</p>
+<p>Existing objectives and required content must be preserved unless the instructor authorizes modifications.</p>
+<h3 id="concept-to-curriculum-pathway">Concept-to-Curriculum Pathway</h3>
+<p>The instructor provides an instructional idea, objective, or desired competency without complete existing materials.</p>
+<p>The system supports the development of instructional direction, foundational content, learning activities, assessment criteria, and cognitive safeguards.</p>
+<p>Generated instructional content must be distinguishable from instructor-provided source material.</p>
+<p>Both pathways must include an instructor approval mechanism before learner-facing deployment.</p>
+<h3 id="module-3-cognitive-safeguard-engine">Module 3 — Cognitive Safeguard Engine</h3>
+<p><strong>Purpose:</strong> Configure the conditions under which AI may participate in instructional activities.</p>
+<p>The system must support activity-level rather than exclusively lesson-level configuration.</p>
+<p>Proposed instructional environments include:</p>
+<h3 id="foundation-closed-fc">Foundation Closed (FC)</h3>
+<p>AI assistance within the FAVR environment is restricted during designated independent activities.</p>
+<h3 id="scaffolded-collaboration-sc">Scaffolded Collaboration (SC)</h3>
+<p>AI provides guided explanations, feedback, questions, examples, and other approved instructional supports.</p>
+<h3 id="augmented-application-aa">Augmented Application (AA)</h3>
+<p>AI contributes to task completion within objective-specific boundaries established by the instructor.</p>
+<h3 id="independent-transfer-it">Independent Transfer (IT)</h3>
+<p>The learner completes a designated assessment or unfamiliar application task independently of generative assistance within the FAVR environment.</p>
+<p>The safeguard engine must support configurable permissions, including:</p>
+<ul><li>Direct answer generation.</li><li>Conceptual explanation.</li><li>Socratic questioning.</li><li>Feedback on learner-generated work.</li><li>Example generation.</li><li>Translation.</li><li>Organization and formatting.</li><li>Source discovery.</li><li>Revision assistance.</li><li>Solution generation.</li><li>Assessment assistance.</li></ul>
+<p>Permissions must be determined by instructional purpose rather than universal restrictions.</p>
+<p>Accessibility accommodations must be considered separately from general AI assistance permissions.</p>
+<p>The system must communicate the active instructional conditions to the learner.</p>
+<p class="notice">See the illustrative <a href="../index.html#product">interactive safeguard demonstration</a> for how the same request could be handled differently under FC, SC, AA and IT. It simulates policy behavior; it is not a live AI model.</p><details class="model-inline-wrap"><summary>View the original model: Safeguard demonstration · Foundation Closed</summary><div class="body model-inline"><img src="../assets/models/safeguard-foundation-closed.png" alt="Mock-up of the safeguard demonstration in Foundation Closed mode with all five assistance permissions restricted." loading="lazy"><p class="caption">The same learner request under Foundation Closed: every assistance category restricted. Illustrative policies, not live AI responses or universal FAVR restrictions. Original figure from the founder documentation.</p></div></details><details class="model-inline-wrap"><summary>View the original model: Safeguard demonstration · Scaffolded Collaboration</summary><div class="body model-inline"><img src="../assets/models/safeguard-scaffolded-collaboration.png" alt="Mock-up of the safeguard demonstration in Scaffolded Collaboration mode with three permissions allowed." loading="lazy"><p class="caption">The same learner request under Scaffolded Collaboration: AI supports the development of argumentation without constructing the argument. Illustrative policies only. Original figure from the founder documentation.</p></div></details>
+<h3 id="module-4-ai-interaction-orchestration">Module 4 — AI Interaction Orchestration</h3>
+<p><strong>Purpose:</strong> Manage AI interactions according to approved instructional conditions.</p>
+<p>The system should operate as an intermediary between the learner and an underlying AI model.</p>
+<p>Each interaction should incorporate relevant context, including:</p>
+<ul><li>The instructional objective.</li><li>The active instructional environment.</li><li>Permitted forms of assistance.</li><li>Prohibited forms of assistance.</li><li>Approved source materials.</li><li>Relevant learner responses.</li><li>Approved accommodations.</li><li>Evidence requirements.</li></ul>
+<p>The system should attempt to prevent or redirect requests that conflict with instructional conditions.</p>
+<p>For example, if a learner requests a completed answer during scaffolded practice, the system may instead provide a guiding question, conceptual explanation, or approved worked example.</p>
+<p>The system should distinguish between:</p>
+<ul><li>What the learner requested.</li><li>What assistance was authorized.</li><li>What assistance was delivered.</li><li>Whether the delivered response complied with the instructional conditions.</li></ul>
+<p>Prompt instructions alone should not be treated as a sufficient enforcement mechanism.</p>
+<p>The technical implementation should investigate permission controls, response validation, structured interaction types, and appropriate failure-handling mechanisms.</p>
+<h3 id="module-5-verification-engine">Module 5 — Verification Engine</h3>
+<p><strong>Purpose:</strong> Support the evaluation of AI-assisted information and outputs.</p>
+<p>The verification engine should address three dimensions.</p>
+<h3 id="source-verification">Source Verification</h3>
+<ul><li>Identify sources associated with generated claims.</li><li>Provide access to available supporting material.</li><li>Distinguish retrieved sources from unverified model-generated references.</li><li>Support credibility and relevance evaluation.</li><li>Enable learners to document verification decisions.</li></ul>
+<h3 id="context-verification">Context Verification</h3>
+<ul><li>Compare generated responses against the approved instructional context.</li><li>Identify potential misinterpretations or omitted constraints.</li><li>Support evaluation of whether source material has been appropriately applied.</li></ul>
+<h3 id="output-verification">Output Verification</h3>
+<ul><li>Evaluate alignment with the objective.</li><li>Identify unsupported claims or reasoning.</li><li>Support decisions to accept, adapt, reject, or escalate an output.</li></ul>
+<p>Automated verification should function as a support mechanism rather than a guarantee of factual accuracy.</p>
+<p>Where appropriate, the learner must participate in verification rather than having the system complete the entire evaluation on their behalf.</p>
+<h3 id="module-6-cognitive-evidence-and-authorship-engine">Module 6 — Cognitive Evidence and Authorship Engine</h3>
+<p><strong>Purpose:</strong> Make meaningful human participation observable.</p>
+<p>The system should capture selected evidence associated with the instructional objective.</p>
+<p>Evidence may include:</p>
+<ul><li>Baseline knowledge checks.</li><li>Independent responses.</li><li>Learner-generated reasoning.</li><li>AI-use decisions.</li><li>Relevant AI contributions.</li><li>Verification decisions.</li><li>Revision rationales.</li><li>Authorship audits.</li><li>Independent explanations.</li><li>Assessment results.</li><li>Delayed retrieval results.</li><li>Transfer performance.</li></ul>
+<p>For substantial writing tasks, the system should support VOICE-based authorship evaluation.</p>
+<p>VOICE distinguishes:</p>
+<ul><li>Viewpoint.</li><li>Observations.</li><li>Interpretation.</li><li>Construction.</li><li>Expression.</li></ul>
+<p>The system should enable learners to identify their contributions and explain the role of AI within each relevant layer.</p>
+<p>The system must not infer authorship solely from writing style, AI-detection scores, or the amount of text generated. Evidence collection must remain proportionate to instructional need and must not depend upon continuous surveillance.</p>
+<h3 id="module-7-accessibility-and-differentiation-engine">Module 7 — Accessibility and Differentiation Engine</h3>
+<p><strong>Purpose:</strong> Provide individualized access to instructional experiences while preserving objective- essential cognitive processes.</p>
+<p>The system should support:</p>
+<ul><li>Multilingual instructional pathways.</li><li>Translation.</li><li>Vocabulary scaffolds.</li><li>Chunked instructions.</li><li>Visual supports.</li><li>Accessible presentation formats.</li><li>Guided practice.</li><li>Adjustable instructional pacing.</li><li>Alternative response formats.</li><li>Individualized accommodations.</li><li>Independent and absent-learner pathways.</li></ul>
+<p>The system must distinguish between an accommodation that provides access to an objective and assistance that performs the objective-essential cognitive process.</p>
+<p>For example, translation may be appropriate when assessing historical reasoning but may require different conditions when assessing independent language proficiency.</p>
+<p>Accommodation requirements must be configurable and subject to appropriate instructor oversight.</p>
+<p>The initial system should prioritize collecting necessary accommodation settings rather than requiring complete sensitive educational or medical records.</p>
+<h3 id="module-8-assessment-and-transfer-engine">Module 8 — Assessment and Transfer Engine</h3>
+<p><strong>Purpose:</strong> Evaluate human capability beyond AI-assisted task completion.</p>
+<p>The system should support:</p>
+<ul><li>Baseline assessments.</li><li>Formative assessments.</li><li>Independent knowledge checks.</li><li>Independent reasoning tasks.</li><li>Oral or written defense.</li><li>Delayed retrieval.</li><li>Modified application tasks.</li><li>Unfamiliar transfer scenarios.</li></ul>
+<p>Assessment results should distinguish between:</p>
+<ul><li>Assisted performance.</li><li>Independent performance.</li><li>Retained understanding.</li><li>Transfer performance.</li></ul>
+<p>These measures must remain connected to the original instructional objective.</p>
+<p>The system must not automatically classify a learner as possessing cognitive agency based on a single score or completed workflow.</p>
+<h3>Figure · Proposed functional architecture</h3><figure class="figure" aria-label="Proposed functional architecture">
+<div class="stack">
+ <div class="node"><b>Instructor interface</b><span>Curriculum · Objectives · Learner needs</span></div>
+ <div class="arrow"></div>
+ <div class="node accent"><b>Objective &amp; capability engine</b><span>Defines required human capability</span></div>
+ <div class="arrow"></div>
+ <div class="row"><div class="node accent"><b>Instructional design engine</b><span>Activities &amp; materials</span></div><div class="node accent"><b>Cognitive safeguard engine</b><span>Permissions &amp; constraints</span></div></div>
+ <div class="arrow"></div>
+ <div class="node dashed"><b>Instructor review &amp; approval</b></div>
+ <div class="arrow"></div>
+ <div class="group"><b>LEARNER ENVIRONMENT</b>
+  <div class="row"><div class="node">AI orchestration</div><div class="node">Verification</div></div>
+  <div class="row" style="margin-top:10px"><div class="node">Accessibility</div><div class="node">Evidence &amp; authorship</div></div>
+  <p class="small muted" style="text-align:center;margin:10px 0 0">Configurable FC · SC · AA · IT conditions</p></div>
+ <div class="arrow"></div>
+ <div class="node"><b>Assessment &amp; transfer engine</b><span>Independent performance · Retention</span></div>
+ <div class="arrow"></div>
+ <div class="node"><b>Instructor evidence dashboard</b><span>Review · Evaluate · Refine</span></div>
+</div>
+<figcaption>Versioned traceability across all modules. Proposed functional architecture. Modules represent responsibilities, not necessarily separate software services.</figcaption>
+</figure><details class="model-inline-wrap"><summary>View the original model: Proposed functional architecture</summary><div class="body model-inline"><img src="../assets/models/functional-architecture.png" alt="Diagram: instructor interface, objective and capability engine, design and safeguard engines, instructor approval, learner environment, assessment engine and evidence dashboard." loading="lazy"><p class="caption">Proposed functional architecture. Modules represent responsibilities, not necessarily separate software services. Versioned traceability across all modules. Original figure from the founder documentation.</p></div></details>
+<h2 id="instructor-workflow"><span class="secnum">7</span>Instructor Workflow</h2>
+<p>The proposed instructor workflow is as follows:</p>
+<ol><li>Create an instructional experience.</li><li>Upload existing materials or define an instructional concept.</li><li>Establish the intended objective.</li><li>Review required knowledge and skills.</li><li>Review objective-essential cognitive processes.</li><li>Configure or approve instructional environments.</li><li>Review generated instructional materials.</li><li>Configure accommodations and differentiated pathways.</li><li>Establish evidence and assessment requirements.</li><li>Approve and deploy the instructional experience.</li><li>Review learner participation and assessment evidence.</li><li>Revise instructional design based on observed outcomes.</li></ol>
+<p>The instructor retains authority over instructional objectives, approved materials, assistance conditions, and consequential assessment decisions.</p>
+<h2 id="learner-workflow"><span class="secnum">8</span>Learner Workflow</h2>
+<p>The proposed learner workflow is as follows:</p>
+<ol><li>Access the assigned instructional experience.</li><li>Review the objective and criteria for success.</li><li>Complete appropriate foundational learning activities.</li><li>Demonstrate prerequisite understanding where required.</li><li>Engage with permitted AI assistance.</li><li>Evaluate relevant AI-generated information.</li><li>Record meaningful decisions and contributions.</li><li>Complete the assigned application task.</li><li>Demonstrate independent understanding.</li><li>Complete retention or transfer activities when assigned.</li></ol>
+<p>The workflow should adapt to learner readiness and instructional purpose.</p>
+<p>Learners should not be required to complete every FAVR component as a separate documentation activity when the objective does not warrant it.</p>
+<h2 id="conceptual-data-architecture"><span class="secnum">9</span>Conceptual Data Architecture</h2>
+<p>The following entities represent proposed logical data requirements rather than a finalized database schema.</p>
+<h3 id="instructional-objective">Instructional Objective</h3>
+<ul><li>Objective identifier.</li><li>Description.</li><li>Required knowledge.</li><li>Required skills.</li><li>Objective-essential cognitive processes.</li><li>Success criteria.</li><li>Version history.</li></ul>
+<h3 id="instructional-experience">Instructional Experience</h3>
+<ul><li>Experience identifier.</li><li>Associated objective.</li><li>Source materials.</li><li>Instructional sequence.</li><li>Activity configuration.</li><li>Assessment requirements.</li><li>Instructor approval status.</li></ul>
+<h3 id="safeguard-policy">Safeguard Policy</h3>
+<ul><li>Associated activity.</li><li>Instructional environment.</li><li>Permitted assistance.</li><li>Restricted assistance.</li><li>Accommodation exceptions.</li><li>Verification requirements.</li><li>Policy version.</li></ul>
+<h3 id="learner-profile">Learner Profile</h3>
+<ul><li>Authorized learner identifier.</li><li>Assigned experiences.</li><li>Relevant readiness information.</li><li>Approved accommodation settings.</li><li>Progress information.</li></ul>
+<h3 id="ai-interaction-record">AI Interaction Record</h3>
+<ul><li>Associated activity.</li><li>Relevant request.</li><li>Active safeguard policy.</li><li>Assistance category.</li><li>Delivered response or permitted evidence extract.</li><li>Compliance status.</li><li>Relevant source references.</li></ul>
+<h3 id="evidence-record">Evidence Record</h3>
+<ul><li>Associated objective.</li><li>Evidence type.</li><li>Learner contribution.</li><li>Assistance conditions.</li><li>Assessment criteria.</li><li>Evaluation result.</li><li>Relevant timestamps.</li></ul>
+<h3 id="transfer-assessment">Transfer Assessment</h3>
+<ul><li>Associated objective.</li><li>Assessment scenario.</li><li>Independence conditions.</li><li>Performance evidence.</li><li>Evaluation result.</li><li>Assessment timing.</li></ul>
+<p>The system should maintain versioned relationships between objectives, instructional experiences, safeguard policies, and evidence.</p>
+<h2 id="traceability-requirements"><span class="secnum">10</span>Traceability Requirements</h2>
+<p>FAVR must preserve a traceable relationship between instructional intent and observed performance.</p>
+<p>The system should enable authorized users to determine:</p>
+<ul><li>Which objective governed an instructional experience.</li><li>Which knowledge and skills were identified as necessary.</li><li>Which instructional materials were approved.</li><li>Which safeguard policy was active.</li><li>Which AI contributions were permitted.</li><li>Which evidence was collected.</li><li>Under what conditions performance was demonstrated.</li><li>Whether the objective or instructional configuration changed.</li></ul>
+<p>Traceability should support instructional review, debugging, research, and responsible AI governance.</p>
+<p>The system should avoid collecting information that is unnecessary for these purposes.</p>
+<h2 id="instructional-material-generation"><span class="secnum">11</span>Instructional Material Generation</h2>
+<p>The product should eventually support the generation of coordinated instructional deliverables from a shared approved instructional specification.</p>
+<p>Potential deliverables include:</p>
+<ul><li>Teacher-facing lesson plans.</li><li>Student-facing materials.</li><li>Completed instructional exemplars.</li><li>Translated materials.</li><li>Accommodated materials.</li><li>Independent learning experiences.</li><li>Absent-student pathways.</li><li>Interactive digital activities.</li><li>Assessment materials.</li><li>Instructor-facing evidence guides.</li></ul>
+<p>All generated deliverables should remain aligned with the same approved objective, content requirements, and safeguard configuration.</p>
+<p>Changes to the instructional specification should be traceable across affected deliverables.</p>
+<p>The system should distinguish between generated drafts, instructor-approved materials, and deployed versions.</p>
+<h2 id="minimum-viable-product"><span class="secnum">12</span>Minimum Viable Product</h2>
+<p>The initial MVP should demonstrate the central FAVR mechanism rather than attempting to reproduce the complete instructional ecosystem.</p>
+<p><strong>The primary MVP hypothesis is:</strong> A defined instructional objective can be translated into configurable AI assistance conditions, meaningful learner evidence, and independent assessment within a functional instructional environment.</p>
+<p>The MVP should include:</p>
+<h3 id="instructor-interface">Instructor Interface</h3>
+<ul><li>Create one instructional experience.</li><li>Define or import an objective.</li><li>Identify required knowledge and skills.</li><li>Configure AI assistance permissions.</li><li>Approve instructional activities.</li><li>Review learner evidence.</li></ul>
+<h3 id="learner-interface">Learner Interface</h3>
+<ul><li>Access an assigned experience.</li><li>Complete an independent knowledge activity.</li><li>Engage with scaffolded AI assistance.</li><li>Complete an augmented application activity.</li><li>Participate in a verification activity.</li><li>Complete an independent assessment.</li></ul>
+<h3 id="safeguard-functionality">Safeguard Functionality</h3>
+<ul><li>Activity-specific AI permissions.</li><li>Visible instructional conditions.</li><li>Redirection of inappropriate assistance requests.</li><li>Basic response compliance checks.</li><li>Instructor-configurable exceptions.</li></ul>
+<h3 id="evidence-functionality">Evidence Functionality</h3>
+<ul><li>Independent learner responses.</li><li>Selected AI contributions.</li><li>Verification decisions.</li><li>Independent assessment results.</li><li>Basic instructor-facing evidence summary.</li></ul>
+<h3 id="accessibility-functionality">Accessibility Functionality</h3>
+<ul><li>At least one translated or scaffolded instructional pathway.</li><li>Accessible interface fundamentals.</li><li>Instructor-controlled accommodation settings. The initial MVP may use one approved instructional unit and a limited number of activity types.</li></ul>
+<p>A successful MVP does not require a complete curriculum-generation platform.</p>
+<figure class="figure" aria-label="FAVR MVP version 0.1">
+<p class="kicker">FAVR MVP — Version 0.1</p>
+<p class="muted small">One instructor. One instructional experience. One complete demonstration of the methodology.</p>
+<div class="stack" style="max-width:none">
+ <div class="node" style="text-align:left"><b>Instructor configuration</b><span>Define the objective, upload instructional material, configure safeguards, and approve activities.</span></div>
+ <div class="arrow"></div>
+ <div class="group" style="border-color:var(--line-2);background:rgba(255,255,255,.02)"><b>LEARNER EXPERIENCE</b>
+  <div class="row three"><div class="node"><b>01</b>Foundation</div><div class="node"><b>02</b>Scaffolded AI</div><div class="node"><b>03</b>Augmented task</div></div>
+  <div class="row three" style="margin-top:10px"><div class="node"><b>04</b>Verification</div><div class="node"><b>05</b>Independent assessment</div><div class="node"><b>06</b>Transfer task</div></div>
+ </div>
+ <div class="arrow"></div>
+ <div class="node" style="text-align:left"><b>Instructor evidence review</b><span>Compare independent reasoning, AI contributions, verification decisions, and independent assessment performance.</span></div>
+</div>
+</figure><details class="model-inline-wrap"><summary>View the original model: FAVR MVP — Version 0.1</summary><div class="body model-inline"><img src="../assets/models/mvp-v0-1.png" alt="Diagram: instructor configuration, six learner-experience steps, and instructor evidence review." loading="lazy"><p class="caption">One instructor. One instructional experience. One complete demonstration of the methodology. Original figure from the founder documentation.</p></div></details>
+<h2 id="features-outside-initial-mvp-scope"><span class="secnum">13</span>Features Outside Initial MVP Scope</h2>
+<p>The following capabilities should be deferred until the central mechanism has been demonstrated:</p>
+<ul><li>Complete learning management system functionality.</li><li>Large-scale institutional integrations.</li><li>Automated generation of every instructional deliverable.</li><li>Comprehensive accommodation automation.</li><li>Advanced predictive analytics.</li><li>Automated cognitive agency scoring.</li><li>Cross-institutional benchmarking.</li><li>Enterprise administration.</li><li>Professional certification infrastructure.</li><li>Multiple AI provider integrations.</li><li>Automated grading of consequential assessments.</li><li>Native mobile applications.</li></ul>
+<p>These capabilities may inform architectural planning without becoming initial development requirements.</p>
+<h2 id="mvp-acceptance-criteria"><span class="secnum">14</span>MVP Acceptance Criteria</h2>
+<p>The MVP should be considered functionally successful when it demonstrates the following:</p>
+<ol><li>An instructor can establish and approve a defined objective.</li><li>The objective can be associated with required human knowledge and skills.</li><li>Different instructional activities can operate under different AI assistance conditions.</li><li>The learner can distinguish between permitted and restricted assistance.</li><li>The system can redirect designated inappropriate requests within its supported interface.</li><li>The learner can engage with approved AI-supported instruction.</li><li>Relevant AI contributions and verification decisions can be captured.</li><li>The learner can complete an independent assessment within the system.</li><li>The instructor can review assisted and independent performance evidence separately.</li><li>The instructional experience, safeguard configuration, and evidence remain traceable.</li><li>At least one accessibility pathway can be implemented without unintentionally changing the objective.</li><li>Known safeguard failures can be identified, documented, and evaluated.</li></ol>
+<p>Functional acceptance does not establish educational effectiveness. Empirical validation requires a separate research protocol.</p>
+<h2 id="nonfunctional-requirements"><span class="secnum">15</span>Nonfunctional Requirements</h2>
+<h3 id="security">Security</h3>
+<ul><li>Appropriate authentication and authorization.</li><li>Role-based access controls.</li><li>Secure handling of instructional and learner information.</li><li>Protection against unauthorized access and data exposure.</li><li>Secure management of AI provider credentials.</li></ul>
+<h3 id="privacy">Privacy</h3>
+<ul><li>Data minimization.</li><li>Defined retention and deletion policies.</li><li>Appropriate restrictions on student information.</li><li>Transparent disclosure of data collection.</li><li>De-identification for authorized research use.</li><li>Review of applicable student privacy and institutional requirements.</li></ul>
+<h3 id="reliability">Reliability</h3>
+<ul><li>Consistent application of configured instructional policies.</li><li>Appropriate handling of model failures.</li><li>Clear error reporting.</li><li>Preservation of learner work where feasible.</li><li>Recovery mechanisms for interrupted sessions.</li></ul>
+<h3 id="accessibility">Accessibility</h3>
+<ul><li>Accessible interface design.</li><li>Keyboard navigation.</li><li>Screen-reader compatibility.</li><li>Appropriate language support.</li><li>Configurable presentation and response formats.</li></ul>
+<p>WCAG 2.2 AA should be evaluated as a proposed accessibility target.</p>
+<h3 id="maintainability">Maintainability</h3>
+<ul><li>Modular system components.</li><li>Versioned instructional configurations.</li><li>Documented interfaces.</li><li>Testable safeguard behavior.</li><li>Reproducible evaluation procedures.</li></ul>
+<h3 id="interoperability">Interoperability</h3>
+<p>The architecture should minimize unnecessary dependence on a single AI model or instructional delivery format.</p>
+<p>Future integration with learning management systems and organizational training environments should be considered during architectural planning.</p>
+<h2 id="technical-risk-and-failure-management"><span class="secnum">16</span>Technical Risk and Failure Management</h2>
+<p>FAVR must recognize that AI-generated behavior is probabilistic and may not consistently comply with instructional constraints.</p>
+<p>Potential failure conditions include:</p>
+<ul><li>Unauthorized answer generation.</li><li>Incorrect or fabricated sources.</li><li>Misinterpretation of instructional context.</li><li>Inappropriate accommodation implementation.</li><li>Prompt injection.</li><li>Inconsistent safeguard enforcement.</li><li>Incorrect assessment feedback.</li><li>Exposure of sensitive information.</li><li>Excessive or unnecessary evidence collection.</li><li>Learner use of external AI tools outside the controlled environment.</li></ul>
+<p>The system should incorporate appropriate prevention, detection, logging, and recovery mechanisms.</p>
+<p>The system must not claim to guarantee independent human performance solely because AI assistance is restricted within its own interface.</p>
+<p>Independent assessment conditions may require additional instructor supervision or assessment design.</p>
+<h2 id="proposed-technical-development-phases"><span class="secnum">17</span>Proposed Technical Development Phases</h2>
+<h3 id="phase-0-technical-discovery">Phase 0 — Technical Discovery</h3>
+<ul><li>Review existing instructional materials and prototypes.</li><li>Evaluate feasibility of the safeguard architecture.</li><li>Identify appropriate system boundaries.</li><li>Determine initial technology requirements.</li><li>Establish development responsibilities.</li><li>Identify privacy and deployment constraints.</li></ul>
+<h3 id="phase-1-proof-of-concept">Phase 1 — Proof of Concept</h3>
+<ul><li>Implement a structured objective.</li><li>Establish configurable instructional conditions.</li><li>Demonstrate differentiated AI responses under different conditions.</li><li>Test representative safeguard failures.</li></ul>
+<h3 id="phase-2-minimum-viable-product">Phase 2 — Minimum Viable Product</h3>
+<ul><li>Develop instructor and learner interfaces.</li><li>Implement the core instructional workflow.</li><li>Collect selected cognitive evidence.</li><li>Enable independent assessment.</li><li>Implement initial accessibility functionality.</li></ul>
+<h3 id="phase-3-controlled-pilot">Phase 3 — Controlled Pilot</h3>
+<ul><li>Deploy within an appropriately authorized instructional setting.</li><li>Evaluate usability and implementation fidelity.</li><li>Collect authorized evidence.</li><li>Identify technical and instructional failures.</li><li>Revise the system.</li></ul>
+<h3 id="phase-4-research-and-validation">Phase 4 — Research and Validation</h3>
+<ul><li>Evaluate independent acquisition.</li><li>Evaluate retention and transfer.</li><li>Assess verification competence.</li><li>Compare assisted and independent performance.</li><li>Investigate accessibility and differentiated outcomes.</li></ul>
+<h3 id="phase-5-expansion">Phase 5 — Expansion</h3>
+<ul><li>Extend instructional development capabilities.</li><li>Introduce additional disciplines and learning environments.</li><li>Evaluate institutional integrations.</li><li>Develop scalable organizational deployment.</li></ul>
+<h2 id="founder-and-technical-responsibilities"><span class="secnum">18</span>Founder and Technical Responsibilities</h2>
+<p>The instructional and methodological founder establishes:</p>
+<ul><li>Framework integrity.</li><li>Product vision.</li><li>Instructional requirements.</li><li>Cognitive safeguards.</li><li>Evidence requirements.</li><li>Research direction.</li><li>Instructional validation criteria.</li></ul>
+<p>The technical lead or prospective technical co-founder contributes:</p>
+<ul><li>Technical feasibility evaluation.</li><li>System architecture.</li><li>Engineering implementation.</li><li>AI orchestration.</li><li>Security and reliability.</li><li>Infrastructure planning.</li><li>Technical testing.</li><li>Development scalability.</li></ul>
+<p>Shared responsibilities should include:</p>
+<ul><li>Product prioritization.</li><li>MVP scope.</li><li>Technical and instructional tradeoffs.</li><li>User experience.</li><li>Risk management.</li><li>Pilot planning.</li><li>Development strategy.</li></ul>
+<p>These responsibilities represent proposed functional divisions and do not establish a formal partnership, ownership arrangement, or executive appointment.</p>
+<h2 id="open-technical-questions"><span class="secnum">19</span>Open Technical Questions</h2>
+<p>The following decisions require technical discovery:</p>
+<ul><li>How should instructional objectives be represented programmatically?</li><li>Which safeguard conditions can be enforced deterministically?</li><li>Which conditions require probabilistic model evaluation?</li><li>How should the system validate AI-generated responses?</li><li>How should approved source materials be retrieved and referenced?</li><li>How can instructional traceability be maintained across generated materials?</li><li>How should accommodations be represented without unnecessary sensitive data?</li><li>What evidence should be stored, summarized, or discarded?</li><li>How should independent assessments be isolated from AI assistance?</li><li>What infrastructure is necessary for a controlled classroom pilot?</li><li>What are the expected development and operating costs?</li><li>Which technical capabilities should be built internally versus integrated through existing services? No specific programming language, database, cloud provider, AI model, or application framework is prescribed at this stage.</li></ul>
+<h2 id="product-integrity-statement"><span class="secnum">20</span>Product Integrity Statement</h2>
+<p>The technological implementation of FAVR must remain accountable to its foundational methodology.</p>
+<p>The product should not optimize for engagement, AI utilization, automation, or task completion at the expense of objective-aligned human cognitive development.</p>
+<p>The system's success must ultimately be evaluated through the capabilities individuals develop, retain, and independently demonstrate.</p>
+<p>Technology is the implementation mechanism.</p>
+<p class="closing">Human capability is the intended outcome.</p>
+<h2 id="current-basis-and-development-needed"><span class="secnum">+</span>Current basis and development needed</h2><p>FAVR would not simply have an AI-on or AI-off setting. It would have objective-dependent assistance permissions.</p><div class="table-wrap scroll"><table><thead><tr><th>Component</th><th>Current basis</th><th>Development needed</th></tr></thead><tbody><tr><td>FAVR methodology</td><td>Founder-developed framework</td><td>Formalize system rules</td></tr><tr><td>Instructional design</td><td>Existing lesson-development workflows</td><td>Structured generation engine</td></tr><tr><td>Interactive learning</td><td>Existing HTML prototypes</td><td>Persistent application environment</td></tr><tr><td>Cognitive safeguards</td><td>Instructional rules and checkpoints</td><td>Programmatic policy enforcement</td></tr><tr><td>Accessibility</td><td>Translated and accommodated materials</td><td>Configurable differentiation</td></tr><tr><td>Verification</td><td>RAVEN, PAACE and FAVR</td><td>Interactive verification workflow</td></tr><tr><td>Authorship</td><td>VOICE framework</td><td>Contribution and evidence interface</td></tr><tr><td>Assessment</td><td>Existing instructional practices</td><td>Structured independent assessment</td></tr><tr><td>Traceability</td><td>Existing development processes</td><td>Versioned data architecture</td></tr><tr><td>Research</td><td>Classroom development experience</td><td>Formal validation protocol</td></tr></tbody></table></div>
+</div>
+<div class="doc-foot"><a href="foundational-framework.html"><small>Previous</small>← Foundational Framework Documentation</a><a href="research-protocol.html" style="text-align:right"><small>Next</small>Research & Validation Protocol →</a></div>
+</article></div>
+<script src="../assets/docs.js"></script><script src="../assets/lightbox.js"></script>
+</body></html>
